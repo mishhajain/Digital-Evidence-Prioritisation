@@ -1,0 +1,12 @@
+torch>=2.2.0
+torchvision>=0.17.0
+transformers>=4.39.0
+numpy>=1.26.0
+pillow>=10.2.0
+python-dateutil>=2.9.0
+python-magic>=0.4.27
+pytsk3>=20231007
+libewf-python>=20240506
+captum>=0.7.0
+pypdf>=4.2.0
+docx2txt>=0.8
